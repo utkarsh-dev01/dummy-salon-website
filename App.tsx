@@ -1,20 +1,21 @@
+
 /**
  * @license
  * SPDX-License-Identifier: Apache-2.0
  */
 
 import { useEffect, useState } from 'react';
-import { AboutSection } from './components/AboutSection';
-import { BookingSection } from './components/BookingSection';
-import { ContactSection } from './components/ContactSection';
-import { ExpertsSection } from './components/ExpertsSection';
-import { Footer } from './components/Footer';
-import { GallerySection } from './components/GallerySection';
-import { HeroSection } from './components/HeroSection';
-import { Navbar } from './components/Navbar';
-import { ServicesSection } from './components/ServicesSection';
-import { SocialSection } from './components/SocialSection';
-import { TestimonialsSection } from './components/TestimonialsSection';
+import { AboutSection } from './AboutSection';
+import { BookingSection } from './BookingSection';
+import { ContactSection } from './ContactSection';
+import { ExpertsSection } from './ExpertsSection';
+import { Footer } from './Footer';
+import { GallerySection } from './GallerySection';
+import { HeroSection } from './HeroSection';
+import { Navbar } from './Navbar';
+import { ServicesSection } from './ServicesSection';
+import { SocialSection } from './SocialSection';
+import { TestimonialsSection } from './TestimonialsSection';
 
 export default function App() {
   const [activeSection, setActiveSection] = useState<string>('home');
