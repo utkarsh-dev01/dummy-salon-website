@@ -1,0 +1,6 @@
+{
+  "name": "Maison Dorée — Luxury Beauty Salon & Atelier",
+  "description": "Luxury beauty salon and Parisian-inspired atelier offering bespoke hair styling, luminous balayage, bridal makeup, botanical facials, and couture nail artistry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

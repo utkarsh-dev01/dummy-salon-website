@@ -1,0 +1,1206 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maison Dorée — Luxury Beauty Salon &amp; Atelier</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="94bf755c7459a7c9===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'champagne-gold': '#C6A15B',
+        'metallic-gold': '#D4AF70',
+        'soft-ivory': '#FFFDF8',
+        'pure-white': '#FFFFFF',
+        'warm-beige': '#F3EBDD',
+        'deep-charcoal': '#292522',
+        'muted-taupe': '#8B8175',
+        'taupe-readable': '#665D4F',
+        'primary': '#C6A15B',
+        'on-primary': '#292522',
+        'primary-deep': '#775A1A',
+        'primary-tint': '#FFEFD7',
+        'surface': '#FFFDF8',
+        'on-surface': '#292522',
+        'surface-card': '#FFFFFF',
+        'on-surface-card': '#292522',
+        'surface-alt': '#F3EBDD',
+        'on-surface-alt': '#292522',
+        'surface-dark': '#292522',
+        'on-surface-dark': '#FFFDF8',
+        'outline': '#D1C5B4',
+        'outline-gold': '#D4AF70',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Playfair Display"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-xl': ['60px', { lineHeight: '68px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-xl-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'title-sm': ['15px', { lineHeight: '22px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '1.4px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'surface-enter': '350ms',
+        'image-zoom': '500ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'image-zoom': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'image-zoom': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Poppins:wght@300;400;500;600&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .gold-gradient-accent {
+      background: linear-gradient(135deg, #C6A15B 0%, #D4AF70 50%, #C6A15B 100%);
+    }
+    .reveal-section {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity 500ms cubic-bezier(0.22, 1, 0.36, 1), transform 500ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal-section {
+        transition: none;
+      }
+    }
+    [hidden] {
+      display: none !important;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-champagne-gold selection:text-deep-charcoal">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- 3. NAVIGATION BAR -->
+    <header id="main-navbar" class="sticky top-0 z-50 w-full bg-pure-white/95 border-b border-outline/40 transition-colors duration-state-change">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10 h-20 flex items-center justify-between gap-gutter-md">
+        <!-- Brand Logo -->
+        <a href="#home" class="flex items-center gap-gutter-sm group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne-gold rounded-sm">
+          <span class="w-8 h-8 rounded-full border border-metallic-gold flex items-center justify-center bg-soft-ivory">
+            <span class="material-symbols-outlined text-primary-deep text-title-sm" aria-hidden="true">spa</span>
+          </span>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-lg" class="font-display text-title-lg text-deep-charcoal tracking-wide">Maison Dorée</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary-deep uppercase tracking-widest">Paris · Beverly Hills</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav aria-label="Primary navigation" class="hidden xl:flex items-center gap-gutter-lg">
+          <a href="#home" data-design-text-token="body-md" class="font-body text-body-md text-deep-charcoal hover:text-primary-deep transition-colors duration-state-change">Home</a>
+          <a href="#about" data-design-text-token="body-md" class="font-body text-body-md text-deep-charcoal hover:text-primary-deep transition-colors duration-state-change">About</a>
+          <a href="#services" data-design-text-token="body-md" class="font-body text-body-md text-deep-charcoal hover:text-primary-deep transition-colors duration-state-change">Services</a>
+          <a href="#gallery" data-design-text-token="body-md" class="font-body text-body-md text-deep-charcoal hover:text-primary-deep transition-colors duration-state-change">Gallery</a>
+          <a href="#team" data-design-text-token="body-md" class="font-body text-body-md text-deep-charcoal hover:text-primary-deep transition-colors duration-state-change">Our Team</a>
+          <a href="#reviews" data-design-text-token="body-md" class="font-body text-body-md text-deep-charcoal hover:text-primary-deep transition-colors duration-state-change">Reviews</a>
+          <a href="#contact" data-design-text-token="body-md" class="font-body text-body-md text-deep-charcoal hover:text-primary-deep transition-colors duration-state-change">Contact</a>
+        </nav>
+
+        <!-- Desktop Book CTA & Mobile Menu Toggle -->
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-primary -->
+          <a href="#booking" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center px-6 py-3.5 rounded-sm gold-gradient-accent text-deep-charcoal hover:opacity-90 transition-opacity duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne-gold focus-visible:ring-offset-2 uppercase tracking-widest">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Book Appointment</span>
+          </a>
+
+          <!-- Mobile Hamburger Button -->
+          <button id="mobile-menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="xl:hidden inline-flex items-center justify-center w-11 h-11 rounded-full bg-pure-white border border-outline-gold text-deep-charcoal hover:bg-champagne-gold transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne-gold">
+            <span id="mobile-menu-icon" class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-nav-drawer" class="hidden xl:hidden bg-pure-white border-t border-outline/40 px-6 py-6">
+        <nav aria-label="Mobile navigation" class="flex flex-col gap-gutter-md">
+          <a href="#home" data-design-text-token="body-lg" class="mobile-nav-link font-body text-body-lg text-deep-charcoal hover:text-primary-deep py-1 border-b border-outline/20">Home</a>
+          <a href="#about" data-design-text-token="body-lg" class="mobile-nav-link font-body text-body-lg text-deep-charcoal hover:text-primary-deep py-1 border-b border-outline/20">About</a>
+          <a href="#services" data-design-text-token="body-lg" class="mobile-nav-link font-body text-body-lg text-deep-charcoal hover:text-primary-deep py-1 border-b border-outline/20">Services</a>
+          <a href="#gallery" data-design-text-token="body-lg" class="mobile-nav-link font-body text-body-lg text-deep-charcoal hover:text-primary-deep py-1 border-b border-outline/20">Gallery</a>
+          <a href="#team" data-design-text-token="body-lg" class="mobile-nav-link font-body text-body-lg text-deep-charcoal hover:text-primary-deep py-1 border-b border-outline/20">Our Team</a>
+          <a href="#reviews" data-design-text-token="body-lg" class="mobile-nav-link font-body text-body-lg text-deep-charcoal hover:text-primary-deep py-1 border-b border-outline/20">Reviews</a>
+          <a href="#contact" data-design-text-token="body-lg" class="mobile-nav-link font-body text-body-lg text-deep-charcoal hover:text-primary-deep py-1 border-b border-outline/20">Contact</a>
+          <a href="#booking" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="mobile-nav-link mt-2 inline-flex items-center justify-center px-6 py-3.5 rounded-sm gold-gradient-accent text-deep-charcoal uppercase tracking-widest">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Book Appointment</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 4. HOMEPAGE HERO SECTION -->
+      <section id="home" class="relative bg-surface overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 lg:px-10 py-14 lg:py-20">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <!-- Hero Copy Column -->
+            <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="w-8 h-px bg-champagne-gold"></span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-primary-deep uppercase tracking-widest">Maison Dorée Atelier</span>
+              </div>
+
+              <!-- COMPONENT: typography-display -->
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-xl" class="font-display text-display-xl-mobile md:text-display-xl text-deep-charcoal text-balance">Beauty is an Art. Let Us Create Yours.</h1>
+
+              <!-- COMPONENT: typography-body -->
+              <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-taupe-readable max-w-prose text-pretty">Experience luxury, elegance, and expert care with every visit.</p>
+
+              <div class="flex flex-wrap items-center gap-gutter-md pt-2">
+                <!-- COMPONENT: button-primary -->
+                <a href="#booking" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-6 py-3.5 rounded-sm gold-gradient-accent text-deep-charcoal hover:opacity-90 transition-opacity duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne-gold focus-visible:ring-offset-2 uppercase tracking-widest">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Book an Appointment</span>
+                </a>
+
+                <!-- COMPONENT: button-secondary -->
+                <a href="#services" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-6 py-3.5 rounded-sm bg-pure-white border border-metallic-gold text-deep-charcoal hover:bg-warm-beige transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne-gold focus-visible:ring-offset-2 uppercase tracking-widest">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Explore Our Services</span>
+                </a>
+              </div>
+
+              <!-- Subtle Editorial Trust Bar -->
+              <div class="grid grid-cols-3 gap-gutter-md pt-6 mt-2 border-t border-outline/40">
+                <div class="flex flex-col">
+                  <span data-design-text-token="headline-md" class="font-headline text-headline-md text-deep-charcoal tabular-nums">15+</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-taupe-readable">Master Artisans</span>
+                </div>
+                <div class="flex flex-col">
+                  <span data-design-text-token="headline-md" class="font-headline text-headline-md text-deep-charcoal tabular-nums">4.98</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-taupe-readable">Client Rating</span>
+                </div>
+                <div class="flex flex-col">
+                  <span data-design-text-token="headline-md" class="font-headline text-headline-md text-deep-charcoal tabular-nums">100%</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-taupe-readable">Botanical Luxury</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Hero Photography Column -->
+            <div class="lg:col-span-6 relative">
+              <div class="relative rounded-md overflow-hidden border border-outline-gold/60 bg-warm-beige aspect-[4/3] lg:aspect-[16/13]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDhlkEqlRnjz5vh4YSexIqzHm9Ad5KYr5u1n0KvEyQYy7At2PigjHgj0VKZlPuWoojIW0QjxcwP2d2SWZzIYmt7dlEiM_dsCT5Qz9XiW5ekAbghcYWGR_jPg6GkipIvH8Q4Y3vM6xlgNpI-QUTwFxH-gSAQZP3u2H3YGYXf8d-yscQqr8qlcKcf0FU-dpeGUHoZuRP_kB1tr77unTwb_HuKQ67h-EDVcJHJo31hGCeSJNwiZndyxz86ueKjCdo" alt="Maison Dorée sunlit luxury salon interior with ivory marble and champagne gold mirrors" class="w-full h-full object-cover" data-stitch-original-src="675692350866c58b===../../images/hero_salon_interior.jpg">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. ABOUT US -->
+      <section id="about" class="bg-surface-alt py-20 lg:py-24 reveal-section">
+        <div class="max-w-7xl mx-auto px-6 lg:px-10">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <!-- Left Photography -->
+            <div class="lg:col-span-6">
+              <div class="rounded-md overflow-hidden border border-outline-gold/50 bg-pure-white p-3">
+                <div class="aspect-[4/3] rounded overflow-hidden">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDlcLpGEQBpCi52lzM4g19KJHj5T86as9qCZPwypFqD4OUIbG-_FWChu_C1rneneU2j4RImU5_C6edpFMIkyhXEHUwLgwIV2SFzOoXqwnTfJ-pgrM3V7h_BJCpyY0Jn496lNWjJfNo9JEUg3ldolS5p3C16PSRe3AXLFd8T4bQa8vz86HdLAJA3R5o5jygxrTUOjCFIlLe5I3TcyqR4uRbtUEriZIfhLShPfu2SSu6GcKeKJkfuwajj8QVqLl8" alt="Private treatment suite inside Maison Dorée with warm beige linen and botanical oils" class="w-full h-full object-cover" data-stitch-original-src="7831ac69b80ae814===../../images/about_salon_atelier.jpg">
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Editorial Story -->
+            <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-sm">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-primary-deep uppercase tracking-widest">Our Heritage</span>
+                <h2 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-deep-charcoal text-balance">A Sanctuary of Quiet Luxury &amp; Bespoke Craft</h2>
+              </div>
+
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-deep-charcoal/90 text-pretty max-w-prose">
+                Founded on the belief that true beauty feels effortless, Maison Dorée pairs Parisian editorial artistry with restorative wellness rituals in calm, private suites.
+              </p>
+
+              <!-- 4 Core Pillars -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md pt-2">
+                <div class="bg-pure-white border border-outline/50 rounded-md p-5 flex flex-col gap-1.5">
+                  <span class="material-symbols-outlined text-primary-deep text-title-lg" aria-hidden="true">workspace_premium</span>
+                  <h3 data-design-text-token="title-sm" class="font-body text-title-sm text-deep-charcoal">Experienced Beauty Experts</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-taupe-readable text-pretty">Internationally trained stylists, master colorists, and bridal artists.</p>
+                </div>
+                <div class="bg-pure-white border border-outline/50 rounded-md p-5 flex flex-col gap-1.5">
+                  <span class="material-symbols-outlined text-primary-deep text-title-lg" aria-hidden="true">eco</span>
+                  <h3 data-design-text-token="title-sm" class="font-body text-title-sm text-deep-charcoal">Premium-Quality Products</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-taupe-readable text-pretty">Clean, botanical European formulations chosen for lasting radiance.</p>
+                </div>
+                <div class="bg-pure-white border border-outline/50 rounded-md p-5 flex flex-col gap-1.5">
+                  <span class="material-symbols-outlined text-primary-deep text-title-lg" aria-hidden="true">favorite</span>
+                  <h3 data-design-text-token="title-sm" class="font-body text-title-sm text-deep-charcoal">Personalized Experiences</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-taupe-readable text-pretty">Every appointment begins with an unhurried, one-on-one consultation.</p>
+                </div>
+                <div class="bg-pure-white border border-outline/50 rounded-md p-5 flex flex-col gap-1.5">
+                  <span class="material-symbols-outlined text-primary-deep text-title-lg" aria-hidden="true">verified_user</span>
+                  <h3 data-design-text-token="title-sm" class="font-body text-title-sm text-deep-charcoal">Impeccable Hygiene</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-taupe-readable text-pretty">Hospital-grade sterilization and single-use luxury linens for every guest.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. OUR SERVICES -->
+      <section id="services" class="bg-surface py-20 lg:py-24 reveal-section">
+        <div class="max-w-7xl mx-auto px-6 lg:px-10">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-12">
+            <div class="flex flex-col gap-gutter-sm max-w-2xl">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-primary-deep uppercase tracking-widest">Curated Menu</span>
+              <h2 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-deep-charcoal text-balance">Our Signature Services</h2>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-taupe-readable max-w-md text-pretty">
+              Thoughtfully tailored treatments crafted to restore, illuminate, and refine your natural elegance.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Service 1: Haircuts & Styling -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group bg-surface-card border border-outline-gold/50 rounded-md overflow-hidden flex flex-col h-full transition-colors duration-surface-enter ease-surface-enter hover:border-champagne-gold shadow-sm">
+              <div class="aspect-[4/3] bg-warm-beige overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDIeLrykl1vHkKOLlY2bKcBPsk_q931f-lkq5UE1yevcvzOBCfJVEPJwsGLhB1lff_cZGcwemCYKs89HaCRgJ-McB3mk4kjpJZMK6jnFEXETKhs9mQcXXnI4j_zanzUvELnyveHukZ0eHXUTK3Z03SCFXMk0vgke3-rgdxVfsepnDnumbWXz2M0qCSaxKMR7zhaCmPs_PaHNrKo2ibIAQc2m-pSuKjQqCesZAPUM54vLBCbxA0RUesBVJ-d" alt="Haircuts and Parisian blowout styling" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="44b00b56ba879d9d===../../images/service_haircuts.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col flex-1 justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-sm">
+                  <header class="flex flex-col gap-1">
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary-deep tabular-nums">From $120</span>
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-deep-charcoal">Haircuts &amp; Styling</h3>
+                  </header>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-taupe-readable text-pretty">Precision tailoring and signature silk blowouts designed for effortless movement.</p>
+                </div>
+                <footer class="pt-gutter-sm border-t border-outline/40">
+                  <button type="button" data-book-service="Haircuts &amp; Styling" class="book-service-btn inline-flex items-center gap-2 text-label-lg font-label uppercase tracking-widest text-deep-charcoal hover:text-primary-deep transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg">Book Now</span>
+                    <span class="material-symbols-outlined text-title-sm" aria-hidden="true">arrow_forward</span>
+                  </button>
+                </footer>
+              </div>
+            </article>
+
+            <!-- Service 2: Hair Coloring & Highlights -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group bg-surface-card border border-outline-gold/50 rounded-md overflow-hidden flex flex-col h-full transition-colors duration-surface-enter ease-surface-enter hover:border-champagne-gold shadow-sm">
+              <div class="aspect-[4/3] bg-warm-beige overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrB_Vb-Fk64AY4fQy3BPbilBU2O28280VUq4Bpgh-QtNc_iXnRMK8F2RQczUM1S7IQDri4wJdMhF4O0VRdxp_WMEcusUsPLbkpyzMnMyGkfAOSwaPQ6F9BWzwhlFcMHj50vpAbYYY-rSVdO1CQI6d4AOYX-cu-jLP4PLFrAw0RuvQcYdp1Iyu3OeuGfA8qsM1qWeP8A-FHPSuGBymzP0PHoqBRws5VoLPV7l1Gq-lOXqoP_qmRlLoSK8Sjhy" alt="Luminous dimensional balayage hair coloring" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="8ab5d54e4926a41d===../../images/service_coloring.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col flex-1 justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-sm">
+                  <header class="flex flex-col gap-1">
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary-deep tabular-nums">From $240</span>
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-deep-charcoal">Hair Coloring &amp; Highlights</h3>
+                  </header>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-taupe-readable text-pretty">Bespoke balayage, glossing, and dimensional highlights with ammonia-free formulas.</p>
+                </div>
+                <footer class="pt-gutter-sm border-t border-outline/40">
+                  <button type="button" data-book-service="Hair Coloring &amp; Highlights" class="book-service-btn inline-flex items-center gap-2 text-label-lg font-label uppercase tracking-widest text-deep-charcoal hover:text-primary-deep transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg">Book Now</span>
+                    <span class="material-symbols-outlined text-title-sm" aria-hidden="true">arrow_forward</span>
+                  </button>
+                </footer>
+              </div>
+            </article>
+
+            <!-- Service 3: Hair Spa & Treatments -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group bg-surface-card border border-outline-gold/50 rounded-md overflow-hidden flex flex-col h-full transition-colors duration-surface-enter ease-surface-enter hover:border-champagne-gold shadow-sm">
+              <div class="aspect-[4/3] bg-warm-beige overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAj8HL-AnSRgyenIa3U4qxeg07j0lVV5YZ-pTsjFYRznzXHo_gmlaHYpMjRYutPkGVy5gbTg1T2OInbGThpgp306x_-Q-_Z6tck00sbtdsjdFyEKjlvE0iDyaUWfe-dtHcJvttviUHGLOIN7jkNMnIoGyMXxfNliVo9TlEUrjmlsWC2nAD5fAVHsdG5jUL-YSp3CeM6PIwXDTs_0HOa0sUl-PiesyX30femQMHlYkPUgSRFWfAzhtwzoME" alt="Botanical hair spa and restorative oil ritual" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="171f07dc76e75df9===../../images/service_hair_spa.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col flex-1 justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-sm">
+                  <header class="flex flex-col gap-1">
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary-deep tabular-nums">From $150</span>
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-deep-charcoal">Hair Spa &amp; Treatments</h3>
+                  </header>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-taupe-readable text-pretty">Deep keratin infusion, aromatic scalp massage, and steamed botanical hydration.</p>
+                </div>
+                <footer class="pt-gutter-sm border-t border-outline/40">
+                  <button type="button" data-book-service="Hair Spa &amp; Treatments" class="book-service-btn inline-flex items-center gap-2 text-label-lg font-label uppercase tracking-widest text-deep-charcoal hover:text-primary-deep transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg">Book Now</span>
+                    <span class="material-symbols-outlined text-title-sm" aria-hidden="true">arrow_forward</span>
+                  </button>
+                </footer>
+              </div>
+            </article>
+
+            <!-- Service 4: Bridal Makeup -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group bg-surface-card border border-outline-gold/50 rounded-md overflow-hidden flex flex-col h-full transition-colors duration-surface-enter ease-surface-enter hover:border-champagne-gold shadow-sm">
+              <div class="aspect-[4/3] bg-warm-beige overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCRVTVocjCDVPT9YIbLsxsOqyeivLmfQfvUaCf7OETBGlbUDGolNqRcVWH-bjZu_kRonglR2OBFBnFdgJUVy4nIguwGB9_FBY4RQUMqCPFk-AfDbnwniDcnQZq4LXdC0HD3mwWdEbWmfcEeaWAWyrVlx1Yf9NxUoZG5tHcYN_nQtOE5HZpr6K0O-wX-4yyWjY4B_iGzMlLGegH2Zvk4tZ4lvrCVo4Une16Nn7Pktn5zW8_ffOcuIQjt" alt="Luminous bridal makeup artistry" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="9d3b2d4863c1e8a0===../../images/service_bridal.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col flex-1 justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-sm">
+                  <header class="flex flex-col gap-1">
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary-deep tabular-nums">From $450</span>
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-deep-charcoal">Bridal Makeup</h3>
+                  </header>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-taupe-readable text-pretty">Timeless, camera-ready radiance with private trial consultation and touch-up kit.</p>
+                </div>
+                <footer class="pt-gutter-sm border-t border-outline/40">
+                  <button type="button" data-book-service="Bridal Makeup" class="book-service-btn inline-flex items-center gap-2 text-label-lg font-label uppercase tracking-widest text-deep-charcoal hover:text-primary-deep transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg">Book Now</span>
+                    <span class="material-symbols-outlined text-title-sm" aria-hidden="true">arrow_forward</span>
+                  </button>
+                </footer>
+              </div>
+            </article>
+
+            <!-- Service 5: Party Makeup -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group bg-surface-card border border-outline-gold/50 rounded-md overflow-hidden flex flex-col h-full transition-colors duration-surface-enter ease-surface-enter hover:border-champagne-gold shadow-sm">
+              <div class="aspect-[4/3] bg-warm-beige overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC7QBy03ZsO6boF6GieIT5S3nYw5XJrR38u5W2JFQNZ-0xpb1vqmvhSb2RA0NGosO7yEA8jRFLOvAxOqqPLCYHRW59e-H6rgryN_chm0fe3SaNsjcLT5HZpsezphE4e-q0uo7IL_VUR7p6jMgX_QUVRd0uueryB-3yNMTkg6mUUKTKqe2rDT4yk-AlGAe1W4p2CgkSom8Fs2cZ_H-GBOgXxZFn1jiXUYuO-hPc6fMNDQUFZpS4UkdDu" alt="Sophisticated evening party makeup" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="70bc6754ed7a48ea===../../images/service_party.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col flex-1 justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-sm">
+                  <header class="flex flex-col gap-1">
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary-deep tabular-nums">From $180</span>
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-deep-charcoal">Party Makeup</h3>
+                  </header>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-taupe-readable text-pretty">Red-carpet sculpting, soft metallic lids, and long-wear satin finishes for any gala.</p>
+                </div>
+                <footer class="pt-gutter-sm border-t border-outline/40">
+                  <button type="button" data-book-service="Party Makeup" class="book-service-btn inline-flex items-center gap-2 text-label-lg font-label uppercase tracking-widest text-deep-charcoal hover:text-primary-deep transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg">Book Now</span>
+                    <span class="material-symbols-outlined text-title-sm" aria-hidden="true">arrow_forward</span>
+                  </button>
+                </footer>
+              </div>
+            </article>
+
+            <!-- Service 6: Facials & Skincare -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group bg-surface-card border border-outline-gold/50 rounded-md overflow-hidden flex flex-col h-full transition-colors duration-surface-enter ease-surface-enter hover:border-champagne-gold shadow-sm">
+              <div class="aspect-[4/3] bg-warm-beige overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBT6y0uJ1h1qT3I2hHe8ULMf0eHlqGG_6_D7HccpocHw8Q-QHrm9Jp6aHhSIWZd-PK9vycbYfI7kqm63WWWv-Uo0jq2wDc9elq5KquZ1Dg62ubRuayB24D-wbOlxwQMNBzi4GBPMAD1I2iAbhRCQf9bcLWtMP0e7r_B1pYUl74qA8XNxP2RqzMXRpzRs2eb1GmJK5yA9rmsKgBaF1I8iEwug4i6XjdsK4P28yt2gh3zfZDM7wA_n6sPPg" alt="Luxury facial and botanical skincare treatment" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="f2a336d0bbc39d57===../../images/service_facial.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col flex-1 justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-sm">
+                  <header class="flex flex-col gap-1">
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary-deep tabular-nums">From $195</span>
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-deep-charcoal">Facials &amp; Skincare</h3>
+                  </header>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-taupe-readable text-pretty">Sculptural lymphatic massage, 24K gold peptide serums, and gentle resurfacing.</p>
+                </div>
+                <footer class="pt-gutter-sm border-t border-outline/40">
+                  <button type="button" data-book-service="Facials &amp; Skincare" class="book-service-btn inline-flex items-center gap-2 text-label-lg font-label uppercase tracking-widest text-deep-charcoal hover:text-primary-deep transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg">Book Now</span>
+                    <span class="material-symbols-outlined text-title-sm" aria-hidden="true">arrow_forward</span>
+                  </button>
+                </footer>
+              </div>
+            </article>
+
+            <!-- Service 7: Manicure & Pedicure -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group bg-surface-card border border-outline-gold/50 rounded-md overflow-hidden flex flex-col h-full transition-colors duration-surface-enter ease-surface-enter hover:border-champagne-gold shadow-sm">
+              <div class="aspect-[4/3] bg-warm-beige overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAtTchF_V1LoK9VL2yMOAkWJb545G2P-vcUaf5XJ-iQSU3fp9sbvtAvkYr2f9fLLSQ5qHjTwv0i-fUqiB7kJAd1MaLUseSd30jfPGmtSvrxfE4qpFVbN2oHCqnvnidAXTPrP1dtwwUAN_MNYZSc41k873guvgo7j11hg9VsifeZtHQfRmoNS4ylmQ7M-fFjKuZV7FZFuRxbnkZjmZtdjxyHdfm0Q5aFpYK8FMQwmTgnfoE2t7IGGQm46jKVSw" alt="Minimalist luxury manicure and pedicure lounge" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="b53422b5560e0c88===../../images/service_mani_pedi.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col flex-1 justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-sm">
+                  <header class="flex flex-col gap-1">
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary-deep tabular-nums">From $110</span>
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-deep-charcoal">Manicure &amp; Pedicure</h3>
+                  </header>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-taupe-readable text-pretty">Detailed cuticle care, warm paraffin conditioning, and sheer couture polish.</p>
+                </div>
+                <footer class="pt-gutter-sm border-t border-outline/40">
+                  <button type="button" data-book-service="Manicure &amp; Pedicure" class="book-service-btn inline-flex items-center gap-2 text-label-lg font-label uppercase tracking-widest text-deep-charcoal hover:text-primary-deep transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg">Book Now</span>
+                    <span class="material-symbols-outlined text-title-sm" aria-hidden="true">arrow_forward</span>
+                  </button>
+                </footer>
+              </div>
+            </article>
+
+            <!-- Service 8: Nail Art -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group bg-surface-card border border-outline-gold/50 rounded-md overflow-hidden flex flex-col h-full transition-colors duration-surface-enter ease-surface-enter hover:border-champagne-gold shadow-sm">
+              <div class="aspect-[4/3] bg-warm-beige overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAcArEGJSChcbPIvg3IVTAAvbULbGOkH_XrJuzSq09DBZV9AP-ARBX0zKeq3uXordYsRQ2RBeR2BW07VaKY1JUlnLLUVB2CbqPFevu7_gNOqHmdcw0gP9X0z1gizfx70f8jKKj2Pxxr_cUCO3U06hGj2AN5AGH9V7XuTNHhHvbTBtwziX-PsbIb2mcFP3CmzMKBI6gNYZv6n3qhvLPG3M_Iwk9v4cg_c2Y5CYXzUp21vnzB8fm5Dz5bXLA" alt="Minimalist gold leaf French manicure nail art" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="87abed8887aacdf6===../../images/service_nail_art.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col flex-1 justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-sm">
+                  <header class="flex flex-col gap-1">
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary-deep tabular-nums">From $85</span>
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-deep-charcoal">Nail Art</h3>
+                  </header>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-taupe-readable text-pretty">Micro-French tips, champagne gold leaf accents, and bespoke minimalist artistry.</p>
+                </div>
+                <footer class="pt-gutter-sm border-t border-outline/40">
+                  <button type="button" data-book-service="Nail Art" class="book-service-btn inline-flex items-center gap-2 text-label-lg font-label uppercase tracking-widest text-deep-charcoal hover:text-primary-deep transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg">Book Now</span>
+                    <span class="material-symbols-outlined text-title-sm" aria-hidden="true">arrow_forward</span>
+                  </button>
+                </footer>
+              </div>
+            </article>
+
+            <!-- Service 9: Waxing & Grooming -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group bg-surface-card border border-outline-gold/50 rounded-md overflow-hidden flex flex-col h-full transition-colors duration-surface-enter ease-surface-enter hover:border-champagne-gold shadow-sm">
+              <div class="aspect-[4/3] bg-warm-beige overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBJU9-N2E4hA394FwxcFxgNqYazUk9-eiXmmAmPXd9CieksVnvp-0onlHvWWd6m961IXIpIdjf1vhRQE52IFcgHp1dyUsHBcOdz4PMves_Dq2lon6B6vgOKHIiHVZAs7gQgcas1mwRCNfJ0wW5MtJIufoy1kdOyc1qrz5CbzRzlxjKaLyKJDYSZZ3EeDeE_hh3fbm4UeDoFYDre60_xSJ5mI2fUc_3CYpobVlLZNF1WELxU6XEyJNIYIw" alt="Private serene waxing and grooming suite" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="a22a5dcb39121b63===../../images/service_waxing.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col flex-1 justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-sm">
+                  <header class="flex flex-col gap-1">
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary-deep tabular-nums">From $65</span>
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-deep-charcoal">Waxing &amp; Grooming</h3>
+                  </header>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-taupe-readable text-pretty">Gentle chamomile hard wax, brow architecture, and soothing botanical aftercare.</p>
+                </div>
+                <footer class="pt-gutter-sm border-t border-outline/40">
+                  <button type="button" data-book-service="Waxing &amp; Grooming" class="book-service-btn inline-flex items-center gap-2 text-label-lg font-label uppercase tracking-widest text-deep-charcoal hover:text-primary-deep transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg">Book Now</span>
+                    <span class="material-symbols-outlined text-title-sm" aria-hidden="true">arrow_forward</span>
+                  </button>
+                </footer>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. GALLERY -->
+      <section id="gallery" class="bg-surface-alt py-20 lg:py-24 reveal-section">
+        <div class="max-w-7xl mx-auto px-6 lg:px-10">
+          <div class="flex flex-col items-center text-center gap-gutter-sm mb-12">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-primary-deep uppercase tracking-widest">Portfolio</span>
+            <h2 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-deep-charcoal text-balance">Editorial Gallery</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-taupe-readable max-w-xl text-pretty">
+              Inside our sunlit suites and recent signature transformations.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg">
+            <!-- Gallery Item 1: Luxury Salon Interiors -->
+            <figure class="group relative rounded-md overflow-hidden border border-outline-gold/50 bg-pure-white aspect-[4/3]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDhlkEqlRnjz5vh4YSexIqzHm9Ad5KYr5u1n0KvEyQYy7At2PigjHgj0VKZlPuWoojIW0QjxcwP2d2SWZzIYmt7dlEiM_dsCT5Qz9XiW5ekAbghcYWGR_jPg6GkipIvH8Q4Y3vM6xlgNpI-QUTwFxH-gSAQZP3u2H3YGYXf8d-yscQqr8qlcKcf0FU-dpeGUHoZuRP_kB1tr77unTwb_HuKQ67h-EDVcJHJo31hGCeSJNwiZndyxz86ueKjCdo" alt="Luxury Salon Interiors" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="675692350866c58b===../../images/hero_salon_interior.jpg">
+              <figcaption class="absolute inset-x-0 bottom-0 px-5 py-3.5 bg-deep-charcoal/90">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-soft-ivory uppercase tracking-widest">Luxury Salon Interiors</span>
+              </figcaption>
+            </figure>
+
+            <!-- Gallery Item 2: Hairstyles & Transformations -->
+            <figure class="group relative rounded-md overflow-hidden border border-outline-gold/50 bg-pure-white aspect-[4/3]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAUPIiMqEKyE0eBq9ojiDWFJnj9p0COeV18jVORJaFDmro09La4frHEmqOY8z9amfuclcxqbLfnraacRyig3qqqjwXn-4NVQlrrgxSvVg0wS7KpwO0wGBUwyoKUCB6Yr-Tv3pBBjw9VXVeGzGPKZk7t200EKbNc9BOQdXtvIcn-Cb5wa92JB9vo0Ocjdyg_1_p9vd9KsPxfh6uwpgIOZRYLIhw9ZXhu8fDen4cJiIJ6GENpsBqI4vfOES_ZuJJwF8U" alt="Hairstyles and Hair Transformations" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="746093b8e3dc4907===../../images/gallery_transformation.jpg">
+              <figcaption class="absolute inset-x-0 bottom-0 px-5 py-3.5 bg-deep-charcoal/90">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-soft-ivory uppercase tracking-widest">Hair Transformations</span>
+              </figcaption>
+            </figure>
+
+            <!-- Gallery Item 3: Bridal Makeup -->
+            <figure class="group relative rounded-md overflow-hidden border border-outline-gold/50 bg-pure-white aspect-[4/3]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDmwZB8t-wmFwQZ4VPKqMBk25hyXZyi9pXA7HQo26zfhWISyU1jKUOc4Fo_ZP_yF-XPGVbVwFcOb2Tz-t5NIPVaVQIuHZ_4fCAuVMpoOv3NayMje47X4pPW31yqdtPiGgLCAkN8Io_lHfNGMoqYsX2yfwJCQOt8cMtA1LYdqRSrwqR0dtLrx4mH6FQJGc036dbRwQOkDH4crBYW6rYpTcfwQxq4tWLxm4TMouB7fJxKBryDncX3W07dzIJOeEeA" alt="Bridal Makeup and Styling" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="6d7ac79ae3cc5336===../../images/gallery_bridal_updo.jpg">
+              <figcaption class="absolute inset-x-0 bottom-0 px-5 py-3.5 bg-deep-charcoal/90">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-soft-ivory uppercase tracking-widest">Bridal Makeup</span>
+              </figcaption>
+            </figure>
+
+            <!-- Gallery Item 4: Party Makeup -->
+            <figure class="group relative rounded-md overflow-hidden border border-outline-gold/50 bg-pure-white aspect-[4/3]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC7QBy03ZsO6boF6GieIT5S3nYw5XJrR38u5W2JFQNZ-0xpb1vqmvhSb2RA0NGosO7yEA8jRFLOvAxOqqPLCYHRW59e-H6rgryN_chm0fe3SaNsjcLT5HZpsezphE4e-q0uo7IL_VUR7p6jMgX_QUVRd0uueryB-3yNMTkg6mUUKTKqe2rDT4yk-AlGAe1W4p2CgkSom8Fs2cZ_H-GBOgXxZFn1jiXUYuO-hPc6fMNDQUFZpS4UkdDu" alt="Evening Party Makeup" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="70bc6754ed7a48ea===../../images/service_party.jpg">
+              <figcaption class="absolute inset-x-0 bottom-0 px-5 py-3.5 bg-deep-charcoal/90">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-soft-ivory uppercase tracking-widest">Party Makeup</span>
+              </figcaption>
+            </figure>
+
+            <!-- Gallery Item 5: Nail Art -->
+            <figure class="group relative rounded-md overflow-hidden border border-outline-gold/50 bg-pure-white aspect-[4/3]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAcArEGJSChcbPIvg3IVTAAvbULbGOkH_XrJuzSq09DBZV9AP-ARBX0zKeq3uXordYsRQ2RBeR2BW07VaKY1JUlnLLUVB2CbqPFevu7_gNOqHmdcw0gP9X0z1gizfx70f8jKKj2Pxxr_cUCO3U06hGj2AN5AGH9V7XuTNHhHvbTBtwziX-PsbIb2mcFP3CmzMKBI6gNYZv6n3qhvLPG3M_Iwk9v4cg_c2Y5CYXzUp21vnzB8fm5Dz5bXLA" alt="Couture Gold Leaf Nail Art" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="87abed8887aacdf6===../../images/service_nail_art.jpg">
+              <figcaption class="absolute inset-x-0 bottom-0 px-5 py-3.5 bg-deep-charcoal/90">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-soft-ivory uppercase tracking-widest">Nail Art</span>
+              </figcaption>
+            </figure>
+
+            <!-- Gallery Item 6: Beauty Treatments -->
+            <figure class="group relative rounded-md overflow-hidden border border-outline-gold/50 bg-pure-white aspect-[4/3]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBT6y0uJ1h1qT3I2hHe8ULMf0eHlqGG_6_D7HccpocHw8Q-QHrm9Jp6aHhSIWZd-PK9vycbYfI7kqm63WWWv-Uo0jq2wDc9elq5KquZ1Dg62ubRuayB24D-wbOlxwQMNBzi4GBPMAD1I2iAbhRCQf9bcLWtMP0e7r_B1pYUl74qA8XNxP2RqzMXRpzRs2eb1GmJK5yA9rmsKgBaF1I8iEwug4i6XjdsK4P28yt2gh3zfZDM7wA_n6sPPg" alt="Restorative Beauty Treatments" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="f2a336d0bbc39d57===../../images/service_facial.jpg">
+              <figcaption class="absolute inset-x-0 bottom-0 px-5 py-3.5 bg-deep-charcoal/90">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-soft-ivory uppercase tracking-widest">Beauty Treatments</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. OUR EXPERTS -->
+      <section id="team" class="bg-surface py-20 lg:py-24 reveal-section">
+        <div class="max-w-7xl mx-auto px-6 lg:px-10">
+          <div class="flex flex-col items-center text-center gap-gutter-sm mb-12">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-primary-deep uppercase tracking-widest">The Artisans</span>
+            <h2 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-deep-charcoal text-balance">Meet Our Experts</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-taupe-readable max-w-xl text-pretty">
+              Each specialist brings editorial precision, calm hospitality, and years of international mastery.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Expert 1 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-card border border-outline rounded-md overflow-hidden flex flex-col h-full transition-transform duration-surface-enter ease-surface-enter hover:-translate-y-1 hover:border-outline-gold">
+              <div class="aspect-[3/4] bg-warm-beige overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDLp5SaxFRz9jZkrGn8vZ8qqr1rt4IiV5bDvEv8ZQcVkNMk3HlhRe1DR6wKa07YuJ6y8zJR--dQm8veodqdZ0Mgqvb-ZTocuvTQjDfb9BWYrx7wskOW0LrygE4XD4Lo3in6F88WZDLXT7eSxZNzLoxWyKJLOK28h-RPzBTTRPNuaGKmrZxSIgGYlr5SNuC6burm_-FxT91vJNQTviSL8iNcATwI76RK_tBE6gZNiKLsNfEfY1toFZXkMg" alt="Camille Laurent, Creative Hair Director" class="w-full h-full object-cover" data-stitch-original-src="bedaa770d9ffb274===../../images/expert_camille.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <header>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-deep-charcoal">Camille Laurent</h3>
+                  <p data-design-text-token="label-lg" class="font-label text-label-lg text-primary-deep uppercase tracking-widest">Creative Hair Director</p>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-taupe-readable text-pretty">Trained in Paris with 14 years crafting architectural cuts and effortless, lived-in silk blowouts.</p>
+              </div>
+            </article>
+
+            <!-- Expert 2 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-card border border-outline rounded-md overflow-hidden flex flex-col h-full transition-transform duration-surface-enter ease-surface-enter hover:-translate-y-1 hover:border-outline-gold">
+              <div class="aspect-[3/4] bg-warm-beige overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBhDuFHneiDEQ4UWnCerKpfJtzFvK9-zBRLmG8KR1pJBS-Ob2m1ZeF4pHva2xbIQEgvqrXLjGWODLpvQYjXntf84_EnAHgY7-LE8AkRnKtvDoB8PE4zDcBPwm2LxmRbP4t2VIZm9e9kZBZzF1pooMShyckUkrUbeBzQH1frwE0eIjAi3N9vqa6me4K-2dN8mNe-hY03Pd20HDzzHINDDJMUBzbxGqPvvs8VVwBJRAHYKMP1GSyvmpA" alt="Julian Mercer, Master Colorist" class="w-full h-full object-cover" data-stitch-original-src="68e8573c2affa6bd===../../images/expert_julian.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <header>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-deep-charcoal">Julian Mercer</h3>
+                  <p data-design-text-token="label-lg" class="font-label text-label-lg text-primary-deep uppercase tracking-widest">Master Colorist</p>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-taupe-readable text-pretty">Renowned for sun-lit champagne balayage, seamless glossing, and gentle botanical color correction.</p>
+              </div>
+            </article>
+
+            <!-- Expert 3 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-card border border-outline rounded-md overflow-hidden flex flex-col h-full transition-transform duration-surface-enter ease-surface-enter hover:-translate-y-1 hover:border-outline-gold">
+              <div class="aspect-[3/4] bg-warm-beige overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDSwo59NEBgk2tU9q1roCmHBc-RhFO28H5irJYMzMpmdWzf5nzdA0UW9ooKMCx-xnAGJG5fP9VsJunNzL6eRtwhN4gfg3sh_Lo8OXLdCGn6-xVw4y7Y3JhlanOlisu9JVxOwilSstXx4-SkpcktUR8al1GPgcBzK8OM0LVBTh4vCsJDCSl1EfCMbrK-BEfLeFAKW_EAoxa1GOuPwOppp7zGZBzdCo84A5ArPk3Cea1Qy36wKkhs" alt="Amara Vance, Bridal &amp; Skincare Director" class="w-full h-full object-cover" data-stitch-original-src="cd2b7a16faba9b67===../../images/expert_amara.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <header>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-deep-charcoal">Amara Vance</h3>
+                  <p data-design-text-token="label-lg" class="font-label text-label-lg text-primary-deep uppercase tracking-widest">Bridal &amp; Skincare Director</p>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-taupe-readable text-pretty">Editorial makeup artist and holistic aesthetician specializing in luminous bridal skin preparation.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. CUSTOMER TESTIMONIALS -->
+      <section id="reviews" class="bg-surface-alt py-20 lg:py-24 reveal-section">
+        <div class="max-w-4xl mx-auto px-6 lg:px-10">
+          <div class="flex flex-col items-center text-center gap-gutter-sm mb-10">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-primary-deep uppercase tracking-widest">Client Reflections</span>
+            <h2 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-deep-charcoal text-balance">Words from Our Guests</h2>
+          </div>
+
+          <!-- COMPONENT: carousel-default -->
+          <section id="testimonial-carousel" aria-label="Client Testimonials" aria-roledescription="carousel" data-component-id="carousel-default" data-component-type="carousel" data-component-variant="default" class="bg-surface-card border border-outline-gold/60 rounded-md p-8 lg:p-12 flex flex-col gap-gutter-lg shadow-sm">
+            <div aria-live="polite" class="min-h-40 flex items-center min-w-0">
+              <!-- Slide 1 -->
+              <div role="group" aria-roledescription="slide" aria-label="1 of 3" class="testimonial-slide flex flex-col gap-gutter-md min-w-0 w-full">
+                <div class="flex items-center gap-1 text-champagne-gold" aria-label="5 out of 5 stars">
+                  <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                </div>
+                <blockquote data-design-text-token="headline-md" class="font-display text-headline-md text-deep-charcoal italic text-pretty">
+                  &#34;An extraordinary sanctuary. My bridal makeup and dimensional balayage felt completely bespoke, and the calm suite made the entire morning unforgettable.&#34;
+                </blockquote>
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="w-6 h-px bg-champagne-gold"></span>
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg text-primary-deep uppercase tracking-widest">Elena Vance · Bridal Client</span>
+                </div>
+              </div>
+
+              <!-- Slide 2 -->
+              <div role="group" aria-roledescription="slide" aria-label="2 of 3" hidden class="testimonial-slide flex flex-col gap-gutter-md min-w-0 w-full">
+                <div class="flex items-center gap-1 text-champagne-gold" aria-label="5 out of 5 stars">
+                  <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                </div>
+                <blockquote data-design-text-token="headline-md" class="font-display text-headline-md text-deep-charcoal italic text-pretty">
+                  &#34;The attention to hygiene, quiet hospitality, and artistry is unmatched. Camille gave me the most effortless haircut I have ever had.&#34;
+                </blockquote>
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="w-6 h-px bg-champagne-gold"></span>
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg text-primary-deep uppercase tracking-widest">Claire Beaumont · Haircuts &amp; Styling</span>
+                </div>
+              </div>
+
+              <!-- Slide 3 -->
+              <div role="group" aria-roledescription="slide" aria-label="3 of 3" hidden class="testimonial-slide flex flex-col gap-gutter-md min-w-0 w-full">
+                <div class="flex items-center gap-1 text-champagne-gold" aria-label="5 out of 5 stars">
+                  <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                </div>
+                <blockquote data-design-text-token="headline-md" class="font-display text-headline-md text-deep-charcoal italic text-pretty">
+                  &#34;Their botanical facial and gold-leaf French manicure are my monthly ritual. Every detail feels thoughtful, unhurried, and deeply restorative.&#34;
+                </blockquote>
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="w-6 h-px bg-champagne-gold"></span>
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg text-primary-deep uppercase tracking-widest">Nadia Al-Mansoor · Skincare &amp; Nail Art</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex items-center justify-between pt-gutter-md border-t border-outline/40">
+              <div role="group" aria-label="Slide controls" class="flex items-center gap-gutter-sm">
+                <button type="button" data-slide-dot="0" aria-label="Slide 1" aria-current="true" class="carousel-dot w-7 h-1.5 rounded-full bg-champagne-gold transition-colors duration-state-change"></button>
+                <button type="button" data-slide-dot="1" aria-label="Slide 2" aria-current="false" class="carousel-dot w-2.5 h-1.5 rounded-full bg-outline hover:bg-metallic-gold transition-colors duration-state-change"></button>
+                <button type="button" data-slide-dot="2" aria-label="Slide 3" aria-current="false" class="carousel-dot w-2.5 h-1.5 rounded-full bg-outline hover:bg-metallic-gold transition-colors duration-state-change"></button>
+              </div>
+              <div class="flex items-center gap-gutter-sm">
+                <button id="carousel-prev" type="button" aria-label="Previous slide" class="inline-flex items-center justify-center w-11 h-11 rounded-full border border-outline-gold text-deep-charcoal hover:bg-champagne-gold transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-sm" aria-hidden="true">arrow_back</span>
+                </button>
+                <button id="carousel-next" type="button" aria-label="Next slide" class="inline-flex items-center justify-center w-11 h-11 rounded-full border border-outline-gold text-deep-charcoal hover:bg-champagne-gold transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-sm" aria-hidden="true">arrow_forward</span>
+                </button>
+              </div>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <!-- 10. SOCIAL MEDIA INTEGRATION -->
+      <section id="social" class="bg-surface py-20 lg:py-24 reveal-section">
+        <div class="max-w-7xl mx-auto px-6 lg:px-10">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-lg mb-10">
+            <div class="flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-primary-deep uppercase tracking-widest">Social Atelier</span>
+              <h2 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-deep-charcoal text-balance">Follow Our Beauty Journey</h2>
+              <a href="https://instagram.com/maisondoree.salon" target="_blank" rel="noopener noreferrer" data-design-text-token="body-lg" class="font-body text-body-lg text-primary-deep hover:text-deep-charcoal transition-colors inline-flex items-center gap-2 w-fit">
+                <span>@maisondoree.salon</span>
+                <span class="material-symbols-outlined text-title-sm" aria-hidden="true">open_in_new</span>
+              </a>
+            </div>
+
+            <!-- Social Links & CTAs -->
+            <div class="flex flex-wrap items-center gap-gutter-md">
+              <div class="flex items-center gap-gutter-sm">
+                <a href="https://instagram.com/maisondoree.salon" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-10 h-10 rounded-full border border-outline-gold bg-pure-white flex items-center justify-center text-deep-charcoal hover:bg-champagne-gold transition-colors duration-state-change">
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zm5.25-2.5a1.125 1.125 0 1 1 0 2.25 1.125 1.125 0 0 1 0-2.25z"></path></svg>
+                </a>
+                <a href="https://facebook.com/maisondoreesalon" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="w-10 h-10 rounded-full border border-outline-gold bg-pure-white flex items-center justify-center text-deep-charcoal hover:bg-champagne-gold transition-colors duration-state-change">
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.5 1.5-1.5h1.7V4.9c-.3 0-1.3-.1-2.5-.1-2.4 0-4.1 1.5-4.1 4.2V11H7.5v3h2.6v8h3.4z"></path></svg>
+                </a>
+                <a href="https://wa.me/15550192834" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="w-10 h-10 rounded-full border border-outline-gold bg-pure-white flex items-center justify-center text-deep-charcoal hover:bg-champagne-gold transition-colors duration-state-change">
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.5-.2-1.1-.4-1.9-.7-3.3-1.4-5.4-4.7-5.6-4.9-.2-.2-1.3-1.8-1.3-3.4s.8-2.4 1.1-2.7c.3-.3.7-.4.9-.4h.7c.2 0 .5-.1.8.6.3.7 1 2.4 1.1 2.6.1.2.1.4 0 .6-.1.2-.2.4-.4.6-.2.2-.4.4-.5.6-.2.2-.3.4-.1.7.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.6 1.6.3.1.5.1.7-.1.2-.2.9-1 1.1-1.4.2-.3.5-.3.8-.2.3.1 2 .9 2.3 1.1.3.2.6.3.7.4.1.2.1.8-.1 1.5z"></path></svg>
+                </a>
+                <a href="https://youtube.com/@maisondoreesalon" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="w-10 h-10 rounded-full border border-outline-gold bg-pure-white flex items-center justify-center text-deep-charcoal hover:bg-champagne-gold transition-colors duration-state-change">
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.7 2.7 0 0 0-1.9-1.9C18 4.8 12 4.8 12 4.8s-6 0-7.7.5a2.7 2.7 0 0 0-1.9 1.9C2 8.9 2 12 2 12s0 3.1.4 4.8a2.7 2.7 0 0 0 1.9 1.9c1.7.5 7.7.5 7.7.5s6 0 7.7-.5a2.7 2.7 0 0 0 1.9-1.9c.4-1.7.4-4.8.4-4.8s0-3.1-.4-4.8zM10 15V9l5.2 3L10 15z"></path></svg>
+                </a>
+                <a href="https://pinterest.com/maisondoreesalon" target="_blank" rel="noopener noreferrer" aria-label="Pinterest" class="w-10 h-10 rounded-full border border-outline-gold bg-pure-white flex items-center justify-center text-deep-charcoal hover:bg-champagne-gold transition-colors duration-state-change">
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.6 19.3c0-.8 0-1.8.2-2.6l1.2-5.1s-.3-.6-.3-1.5c0-1.4.8-2.5 1.8-2.5.9 0 1.3.6 1.3 1.4 0 .9-.6 2.2-.9 3.4-.2 1 .5 1.8 1.5 1.8 1.8 0 3.1-2.3 3.1-5 0-2.1-1.4-3.6-3.9-3.6-2.8 0-4.6 2.1-4.6 4.4 0 .8.2 1.4.6 1.8.2.2.2.3.1.5l-.2.9c-.1.3-.3.4-.6.3-1.3-.5-1.9-2-1.9-3.6 0-2.7 2.3-6 6.8-6 3.6 0 6 2.6 6 5.4 0 3.7-2.1 6.5-5.1 6.5-1 0-2-.5-2.3-1.1l-.6 2.4c-.2.9-.8 1.9-1.2 2.6.9.3 1.9.4 2.9.4a10 10 0 0 0 0-20z"></path></svg>
+                </a>
+              </div>
+
+              <a href="https://instagram.com/maisondoree.salon" target="_blank" rel="noopener noreferrer" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-6 py-3.5 rounded-sm gold-gradient-accent text-deep-charcoal hover:opacity-90 transition-opacity duration-state-change uppercase tracking-widest">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Follow Us</span>
+              </a>
+
+              <a href="https://wa.me/15550192834?text=Hello%20Maison%20Dor%C3%A9e%2C%20I%20would%20like%20to%20inquire%20about%20an%20appointment." target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-sm bg-deep-charcoal text-soft-ivory border border-metallic-gold hover:bg-champagne-gold hover:text-deep-charcoal transition-colors duration-state-change uppercase tracking-widest">
+                <span class="material-symbols-outlined text-title-sm" aria-hidden="true">chat</span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">WhatsApp</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Instagram-Style 6-Photo Grid -->
+          <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-gutter-md">
+            <a href="https://instagram.com/maisondoree.salon" target="_blank" rel="noopener noreferrer" class="group aspect-square rounded-md overflow-hidden border border-outline/60 bg-warm-beige">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB_Vb-Fk64AY4fQy3BPbilBU2O28280VUq4Bpgh-QtNc_iXnRMK8F2RQczUM1S7IQDri4wJdMhF4O0VRdxp_WMEcusUsPLbkpyzMnMyGkfAOSwaPQ6F9BWzwhlFcMHj50vpAbYYY-rSVdO1CQI6d4AOYX-cu-jLP4PLFrAw0RuvQcYdp1Iyu3OeuGfA8qsM1qWeP8A-FHPSuGBymzP0PHoqBRws5VoLPV7l1Gq-lOXqoP_qmRlLoSK8Sjhy" alt="Champagne balayage on Instagram" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="8ab5d54e4926a41d===../../images/service_coloring.jpg">
+            </a>
+            <a href="https://instagram.com/maisondoree.salon" target="_blank" rel="noopener noreferrer" class="group aspect-square rounded-md overflow-hidden border border-outline/60 bg-warm-beige">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCRVTVocjCDVPT9YIbLsxsOqyeivLmfQfvUaCf7OETBGlbUDGolNqRcVWH-bjZu_kRonglR2OBFBnFdgJUVy4nIguwGB9_FBY4RQUMqCPFk-AfDbnwniDcnQZq4LXdC0HD3mwWdEbWmfcEeaWAWyrVlx1Yf9NxUoZG5tHcYN_nQtOE5HZpr6K0O-wX-4yyWjY4B_iGzMlLGegH2Zvk4tZ4lvrCVo4Une16Nn7Pktn5zW8_ffOcuIQjt" alt="Bridal glow on Instagram" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="9d3b2d4863c1e8a0===../../images/service_bridal.jpg">
+            </a>
+            <a href="https://instagram.com/maisondoree.salon" target="_blank" rel="noopener noreferrer" class="group aspect-square rounded-md overflow-hidden border border-outline/60 bg-warm-beige">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAcArEGJSChcbPIvg3IVTAAvbULbGOkH_XrJuzSq09DBZV9AP-ARBX0zKeq3uXordYsRQ2RBeR2BW07VaKY1JUlnLLUVB2CbqPFevu7_gNOqHmdcw0gP9X0z1gizfx70f8jKKj2Pxxr_cUCO3U06hGj2AN5AGH9V7XuTNHhHvbTBtwziX-PsbIb2mcFP3CmzMKBI6gNYZv6n3qhvLPG3M_Iwk9v4cg_c2Y5CYXzUp21vnzB8fm5Dz5bXLA" alt="Gold leaf manicure on Instagram" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="87abed8887aacdf6===../../images/service_nail_art.jpg">
+            </a>
+            <a href="https://instagram.com/maisondoree.salon" target="_blank" rel="noopener noreferrer" class="group aspect-square rounded-md overflow-hidden border border-outline/60 bg-warm-beige">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDlcLpGEQBpCi52lzM4g19KJHj5T86as9qCZPwypFqD4OUIbG-_FWChu_C1rneneU2j4RImU5_C6edpFMIkyhXEHUwLgwIV2SFzOoXqwnTfJ-pgrM3V7h_BJCpyY0Jn496lNWjJfNo9JEUg3ldolS5p3C16PSRe3AXLFd8T4bQa8vz86HdLAJA3R5o5jygxrTUOjCFIlLe5I3TcyqR4uRbtUEriZIfhLShPfu2SSu6GcKeKJkfuwajj8QVqLl8" alt="Private suite on Instagram" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="7831ac69b80ae814===../../images/about_salon_atelier.jpg">
+            </a>
+            <a href="https://instagram.com/maisondoree.salon" target="_blank" rel="noopener noreferrer" class="group aspect-square rounded-md overflow-hidden border border-outline/60 bg-warm-beige">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAj8HL-AnSRgyenIa3U4qxeg07j0lVV5YZ-pTsjFYRznzXHo_gmlaHYpMjRYutPkGVy5gbTg1T2OInbGThpgp306x_-Q-_Z6tck00sbtdsjdFyEKjlvE0iDyaUWfe-dtHcJvttviUHGLOIN7jkNMnIoGyMXxfNliVo9TlEUrjmlsWC2nAD5fAVHsdG5jUL-YSp3CeM6PIwXDTs_0HOa0sUl-PiesyX30femQMHlYkPUgSRFWfAzhtwzoME" alt="Botanical hair spa on Instagram" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="171f07dc76e75df9===../../images/service_hair_spa.jpg">
+            </a>
+            <a href="https://instagram.com/maisondoree.salon" target="_blank" rel="noopener noreferrer" class="group aspect-square rounded-md overflow-hidden border border-outline/60 bg-warm-beige">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDmwZB8t-wmFwQZ4VPKqMBk25hyXZyi9pXA7HQo26zfhWISyU1jKUOc4Fo_ZP_yF-XPGVbVwFcOb2Tz-t5NIPVaVQIuHZ_4fCAuVMpoOv3NayMje47X4pPW31yqdtPiGgLCAkN8Io_lHfNGMoqYsX2yfwJCQOt8cMtA1LYdqRSrwqR0dtLrx4mH6FQJGc036dbRwQOkDH4crBYW6rYpTcfwQxq4tWLxm4TMouB7fJxKBryDncX3W07dzIJOeEeA" alt="Bridal chignon on Instagram" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="6d7ac79ae3cc5336===../../images/gallery_bridal_updo.jpg">
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 11. APPOINTMENT BOOKING SECTION -->
+      <section id="booking" class="bg-surface-alt py-20 lg:py-24 reveal-section">
+        <div class="max-w-4xl mx-auto px-6 lg:px-10">
+          <div class="bg-pure-white border border-outline-gold/70 rounded-md p-8 lg:p-12 shadow-sm">
+            <div class="flex flex-col items-center text-center gap-gutter-sm mb-10">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-primary-deep uppercase tracking-widest">Reservations</span>
+              <h2 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-deep-charcoal text-balance">Reserve Your Appointment</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-taupe-readable max-w-lg text-pretty">
+                Request your preferred date and treatment below, or message our concierge directly on WhatsApp for immediate scheduling.
+              </p>
+            </div>
+
+            <form id="booking-form" novalidate class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+              <!-- Customer Name -->
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-deep-charcoal">Customer Name</span>
+                <input id="booking-name" name="name" type="text" required placeholder="Sophia Delacroix" class="w-full px-4 py-3 rounded-sm bg-soft-ivory border border-outline text-deep-charcoal placeholder:text-taupe-readable font-body text-body-md focus:border-champagne-gold focus:ring-1 focus:ring-champagne-gold focus:outline-none transition-colors duration-state-change">
+              </label>
+
+              <!-- Phone Number -->
+              <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-deep-charcoal">Phone Number</span>
+                <div class="relative flex items-center">
+                  <span aria-hidden="true" class="material-symbols-outlined absolute left-3.5 text-taupe-readable text-title-sm">call</span>
+                  <input id="booking-phone" name="phone" type="tel" required placeholder="+1 (555) 234-8910" inputmode="tel" class="w-full pl-11 pr-4 py-3 rounded-sm bg-soft-ivory border border-outline text-deep-charcoal placeholder:text-taupe-readable font-body text-body-md focus:border-champagne-gold focus:ring-1 focus:ring-champagne-gold focus:outline-none transition-colors duration-state-change">
+                </div>
+              </label>
+
+              <!-- Preferred Service -->
+              <label class="md:col-span-2 flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-deep-charcoal">Preferred Service</span>
+                <select id="booking-service" name="service" required class="w-full px-4 py-3 rounded-sm bg-soft-ivory border border-outline text-deep-charcoal font-body text-body-md focus:border-champagne-gold focus:ring-1 focus:ring-champagne-gold focus:outline-none transition-colors duration-state-change">
+                  <option value>Select a signature treatment</option>
+                  <option value="Haircuts &amp; Styling">Haircuts &amp; Styling</option>
+                  <option value="Hair Coloring &amp; Highlights">Hair Coloring &amp; Highlights</option>
+                  <option value="Hair Spa &amp; Treatments">Hair Spa &amp; Treatments</option>
+                  <option value="Bridal Makeup">Bridal Makeup</option>
+                  <option value="Party Makeup">Party Makeup</option>
+                  <option value="Facials &amp; Skincare">Facials &amp; Skincare</option>
+                  <option value="Manicure &amp; Pedicure">Manicure &amp; Pedicure</option>
+                  <option value="Nail Art">Nail Art</option>
+                  <option value="Waxing &amp; Grooming">Waxing &amp; Grooming</option>
+                </select>
+              </label>
+
+              <!-- Preferred Date -->
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-deep-charcoal">Preferred Date</span>
+                <input id="booking-date" name="date" type="date" required class="w-full px-4 py-3 rounded-sm bg-soft-ivory border border-outline text-deep-charcoal font-mono text-mono-md focus:border-champagne-gold focus:ring-1 focus:ring-champagne-gold focus:outline-none transition-colors duration-state-change">
+              </label>
+
+              <!-- Preferred Time -->
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-deep-charcoal">Preferred Time</span>
+                <select id="booking-time" name="time" required class="w-full px-4 py-3 rounded-sm bg-soft-ivory border border-outline text-deep-charcoal font-mono text-mono-md focus:border-champagne-gold focus:ring-1 focus:ring-champagne-gold focus:outline-none transition-colors duration-state-change">
+                  <option value>Select time slot</option>
+                  <option value="09:30 AM">09:30 AM</option>
+                  <option value="11:00 AM">11:00 AM</option>
+                  <option value="01:00 PM">01:00 PM</option>
+                  <option value="03:00 PM">03:00 PM</option>
+                  <option value="05:00 PM">05:00 PM</option>
+                </select>
+              </label>
+
+              <!-- Feedback Banner -->
+              <div id="booking-feedback" role="status" aria-live="polite" class="hidden md:col-span-2 rounded-sm p-4 border"></div>
+
+              <!-- Actions -->
+              <div class="md:col-span-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-gutter-md pt-2">
+                <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="flex-1 inline-flex items-center justify-center px-6 py-3.5 rounded-sm gold-gradient-accent text-deep-charcoal hover:opacity-90 transition-opacity duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne-gold uppercase tracking-widest">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Book My Appointment</span>
+                </button>
+
+                <button id="whatsapp-booking-btn" type="button" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-sm bg-deep-charcoal text-soft-ivory border border-metallic-gold hover:bg-champagne-gold hover:text-deep-charcoal transition-colors duration-state-change uppercase tracking-widest">
+                  <span class="material-symbols-outlined text-title-sm" aria-hidden="true">chat</span>
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Book via WhatsApp</span>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- 12. CONTACT US -->
+      <section id="contact" class="bg-surface py-20 lg:py-24 reveal-section">
+        <div class="max-w-7xl mx-auto px-6 lg:px-10">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch">
+            <!-- Left: Contact Details -->
+            <div class="lg:col-span-5 flex flex-col justify-between gap-gutter-lg bg-pure-white border border-outline-gold/50 rounded-md p-8 lg:p-10">
+              <div class="flex flex-col gap-gutter-sm">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-primary-deep uppercase tracking-widest">Visit Us</span>
+                <h2 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-deep-charcoal">Concierge &amp; Location</h2>
+              </div>
+
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-start gap-gutter-md">
+                  <span class="material-symbols-outlined text-primary-deep text-title-lg mt-0.5" aria-hidden="true">location_on</span>
+                  <div>
+                    <h3 data-design-text-token="title-sm" class="font-body text-title-sm text-deep-charcoal">Salon Address</h3>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-taupe-readable text-pretty">428 Via Rodeo Atelier Suite, Beverly Hills, CA 90210</p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-gutter-md">
+                  <span class="material-symbols-outlined text-primary-deep text-title-lg mt-0.5" aria-hidden="true">call</span>
+                  <div>
+                    <h3 data-design-text-token="title-sm" class="font-body text-title-sm text-deep-charcoal">Contact Number</h3>
+                    <a href="tel:+15550192834" data-design-text-token="mono-md" class="font-mono text-mono-md text-taupe-readable hover:text-primary-deep tabular-nums">+1 (555) 019-2834</a>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-gutter-md">
+                  <span class="material-symbols-outlined text-primary-deep text-title-lg mt-0.5" aria-hidden="true">mail</span>
+                  <div>
+                    <h3 data-design-text-token="title-sm" class="font-body text-title-sm text-deep-charcoal">Email Address</h3>
+                    <a href="mailto:concierge@maisondoree.salon" data-design-text-token="body-md" class="font-body text-body-md text-taupe-readable hover:text-primary-deep">concierge@maisondoree.salon</a>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-gutter-md">
+                  <span class="material-symbols-outlined text-primary-deep text-title-lg mt-0.5" aria-hidden="true">schedule</span>
+                  <div>
+                    <h3 data-design-text-token="title-sm" class="font-body text-title-sm text-deep-charcoal">Opening Hours</h3>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-taupe-readable">Tue – Fri: 9:00 AM – 8:00 PM</p>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-taupe-readable">Sat: 9:00 AM – 7:00 PM · Sun: 10:00 AM – 5:00 PM</p>
+                  </div>
+                </div>
+              </div>
+
+              <a href="https://wa.me/15550192834" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-sm bg-deep-charcoal text-soft-ivory border border-metallic-gold hover:bg-champagne-gold hover:text-deep-charcoal transition-colors duration-state-change uppercase tracking-widest">
+                <span class="material-symbols-outlined text-title-sm" aria-hidden="true">chat</span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Message on WhatsApp</span>
+              </a>
+            </div>
+
+            <!-- Right: Architectural Google Maps Location Card -->
+            <div class="lg:col-span-7 rounded-md overflow-hidden border border-outline-gold/60 bg-warm-beige relative min-h-80 flex flex-col justify-between p-8">
+              <!-- Subtle Architectural Map Grid Lines -->
+              <div class="absolute inset-0 opacity-35 pointer-events-none">
+                <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <pattern id="atelier-map-grid" width="64" height="64" patternUnits="userSpaceOnUse">
+                      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="#C6A15B" stroke-width="0.75"></path>
+                    </pattern>
+                  </defs>
+                  <rect width="100%" height="100%" fill="url(#atelier-map-grid)"></rect>
+                </svg>
+              </div>
+
+              <div class="relative z-10 flex flex-wrap items-center justify-between gap-2">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg bg-pure-white/95 border border-outline-gold px-4 py-1.5 rounded-full text-deep-charcoal uppercase tracking-widest">Google Maps · Beverly Hills</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md bg-pure-white/95 border border-outline px-3 py-1 rounded-sm text-primary-deep tabular-nums">34.0696° N, 118.4018° W</span>
+              </div>
+
+              <!-- Center Location Pin -->
+              <div class="relative z-10 my-auto flex flex-col items-center text-center gap-gutter-sm py-8">
+                <div class="w-16 h-16 rounded-full gold-gradient-accent border-4 border-pure-white shadow-md flex items-center justify-center">
+                  <span class="material-symbols-outlined text-deep-charcoal text-headline-md" aria-hidden="true">location_on</span>
+                </div>
+                <div class="bg-pure-white/95 border border-outline-gold rounded-md px-6 py-4 shadow-sm max-w-sm">
+                  <p data-design-text-token="title-lg" class="font-title text-title-lg text-deep-charcoal">Maison Dorée</p>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-taupe-readable text-pretty">428 Via Rodeo Atelier Suite, Beverly Hills</p>
+                </div>
+              </div>
+
+              <div class="relative z-10 flex justify-end">
+                <a href="https://maps.google.com/?q=Beverly+Hills+CA+90210" target="_blank" rel="noopener noreferrer" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-sm bg-pure-white border border-metallic-gold text-deep-charcoal hover:bg-champagne-gold transition-colors duration-state-change uppercase tracking-widest">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Open in Google Maps</span>
+                  <span class="material-symbols-outlined text-title-sm" aria-hidden="true">open_in_new</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 13. PREMIUM FOOTER -->
+    <footer class="bg-surface-dark text-on-surface-dark border-t border-metallic-gold/40">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10 py-16">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-xl pb-12 border-b border-outline/20">
+          <!-- Brand & Description -->
+          <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-8 h-8 rounded-full border border-champagne-gold flex items-center justify-center">
+                <span class="material-symbols-outlined text-champagne-gold text-title-sm" aria-hidden="true">spa</span>
+              </span>
+              <span data-design-text-token="headline-md" class="font-display text-headline-md text-pure-white">Maison Dorée</span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-outline max-w-sm text-pretty">
+              An international luxury beauty salon dedicated to effortless Parisian hair artistry, luminous bridal beauty, and restorative botanical skincare.
+            </p>
+            <div class="flex items-center gap-gutter-sm pt-2">
+              <a href="https://instagram.com/maisondoree.salon" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-10 h-10 rounded-full border border-champagne-gold/60 flex items-center justify-center text-champagne-gold hover:bg-champagne-gold hover:text-deep-charcoal transition-colors duration-state-change">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zm5.25-2.5a1.125 1.125 0 1 1 0 2.25 1.125 1.125 0 0 1 0-2.25z"></path></svg>
+              </a>
+              <a href="https://wa.me/15550192834" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="w-10 h-10 rounded-full border border-champagne-gold/60 flex items-center justify-center text-champagne-gold hover:bg-champagne-gold hover:text-deep-charcoal transition-colors duration-state-change">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.5-.2-1.1-.4-1.9-.7-3.3-1.4-5.4-4.7-5.6-4.9-.2-.2-1.3-1.8-1.3-3.4s.8-2.4 1.1-2.7c.3-.3.7-.4.9-.4h.7c.2 0 .5-.1.8.6.3.7 1 2.4 1.1 2.6.1.2.1.4 0 .6-.1.2-.2.4-.4.6-.2.2-.4.4-.5.6-.2.2-.3.4-.1.7.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.6 1.6.3.1.5.1.7-.1.2-.2.9-1 1.1-1.4.2-.3.5-.3.8-.2.3.1 2 .9 2.3 1.1.3.2.6.3.7.4.1.2.1.8-.1 1.5z"></path></svg>
+              </a>
+              <a href="https://facebook.com/maisondoreesalon" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="w-10 h-10 rounded-full border border-champagne-gold/60 flex items-center justify-center text-champagne-gold hover:bg-champagne-gold hover:text-deep-charcoal transition-colors duration-state-change">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.5 1.5-1.5h1.7V4.9c-.3 0-1.3-.1-2.5-.1-2.4 0-4.1 1.5-4.1 4.2V11H7.5v3h2.6v8h3.4z"></path></svg>
+              </a>
+              <a href="https://pinterest.com/maisondoreesalon" target="_blank" rel="noopener noreferrer" aria-label="Pinterest" class="w-10 h-10 rounded-full border border-champagne-gold/60 flex items-center justify-center text-champagne-gold hover:bg-champagne-gold hover:text-deep-charcoal transition-colors duration-state-change">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.6 19.3c0-.8 0-1.8.2-2.6l1.2-5.1s-.3-.6-.3-1.5c0-1.4.8-2.5 1.8-2.5.9 0 1.3.6 1.3 1.4 0 .9-.6 2.2-.9 3.4-.2 1 .5 1.8 1.5 1.8 1.8 0 3.1-2.3 3.1-5 0-2.1-1.4-3.6-3.9-3.6-2.8 0-4.6 2.1-4.6 4.4 0 .8.2 1.4.6 1.8.2.2.2.3.1.5l-.2.9c-.1.3-.3.4-.6.3-1.3-.5-1.9-2-1.9-3.6 0-2.7 2.3-6 6.8-6 3.6 0 6 2.6 6 5.4 0 3.7-2.1 6.5-5.1 6.5-1 0-2-.5-2.3-1.1l-.6 2.4c-.2.9-.8 1.9-1.2 2.6.9.3 1.9.4 2.9.4a10 10 0 0 0 0-20z"></path></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick Navigation -->
+          <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+            <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-champagne-gold uppercase tracking-widest mb-1">Navigation</h3>
+            <a href="#home" data-design-text-token="body-md" class="font-body text-body-md text-outline hover:text-pure-white transition-colors">Home</a>
+            <a href="#about" data-design-text-token="body-md" class="font-body text-body-md text-outline hover:text-pure-white transition-colors">About Us</a>
+            <a href="#services" data-design-text-token="body-md" class="font-body text-body-md text-outline hover:text-pure-white transition-colors">Services</a>
+            <a href="#gallery" data-design-text-token="body-md" class="font-body text-body-md text-outline hover:text-pure-white transition-colors">Gallery</a>
+            <a href="#team" data-design-text-token="body-md" class="font-body text-body-md text-outline hover:text-pure-white transition-colors">Our Team</a>
+          </div>
+
+          <!-- Services -->
+          <div class="lg:col-span-3 flex flex-col gap-gutter-sm">
+            <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-champagne-gold uppercase tracking-widest mb-1">Services</h3>
+            <a href="#services" data-design-text-token="body-md" class="font-body text-body-md text-outline hover:text-pure-white transition-colors">Haircuts &amp; Styling</a>
+            <a href="#services" data-design-text-token="body-md" class="font-body text-body-md text-outline hover:text-pure-white transition-colors">Hair Coloring &amp; Highlights</a>
+            <a href="#services" data-design-text-token="body-md" class="font-body text-body-md text-outline hover:text-pure-white transition-colors">Bridal &amp; Party Makeup</a>
+            <a href="#services" data-design-text-token="body-md" class="font-body text-body-md text-outline hover:text-pure-white transition-colors">Facials &amp; Skincare</a>
+            <a href="#services" data-design-text-token="body-md" class="font-body text-body-md text-outline hover:text-pure-white transition-colors">Manicure, Pedicure &amp; Nail Art</a>
+          </div>
+
+          <!-- Contact -->
+          <div class="lg:col-span-3 flex flex-col gap-gutter-sm">
+            <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-champagne-gold uppercase tracking-widest mb-1">Contact</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-outline text-balance">428 Via Rodeo Atelier Suite, Beverly Hills, CA 90210</p>
+            <a href="tel:+15550192834" data-design-text-token="mono-md" class="font-mono text-mono-md text-outline hover:text-champagne-gold tabular-nums">+1 (555) 019-2834</a>
+            <a href="mailto:concierge@maisondoree.salon" data-design-text-token="body-md" class="font-body text-body-md text-outline hover:text-champagne-gold">concierge@maisondoree.salon</a>
+            <div class="flex items-center gap-4 pt-2">
+              <a href="https://instagram.com/maisondoree.salon" target="_blank" rel="noopener noreferrer" data-design-text-token="label-lg" class="font-label text-label-lg text-champagne-gold hover:underline">Instagram</a>
+              <a href="https://wa.me/15550192834" target="_blank" rel="noopener noreferrer" data-design-text-token="label-lg" class="font-label text-label-lg text-champagne-gold hover:underline">WhatsApp</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+          <p data-design-text-token="body-md" class="font-body text-body-md text-outline">© 2026 Maison Dorée Luxury Beauty Salon. All rights reserved.</p>
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-outline uppercase tracking-widest">Crafted with Quiet Elegance</p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      // Mobile Navigation Toggle
+      const menuBtn = document.getElementById('mobile-menu-toggle');
+      const menuDrawer = document.getElementById('mobile-nav-drawer');
+      const menuIcon = document.getElementById('mobile-menu-icon');
+
+      if (menuBtn && menuDrawer && menuIcon) {
+        menuBtn.addEventListener('click', function () {
+          const isOpen = !menuDrawer.classList.contains('hidden');
+          menuDrawer.classList.toggle('hidden');
+          menuBtn.setAttribute('aria-expanded', String(!isOpen));
+          menuIcon.textContent = isOpen ? 'menu' : 'close';
+        });
+
+        document.querySelectorAll('.mobile-nav-link').forEach(function (link) {
+          link.addEventListener('click', function () {
+            menuDrawer.classList.add('hidden');
+            menuBtn.setAttribute('aria-expanded', 'false');
+            menuIcon.textContent = 'menu';
+          });
+        });
+      }
+
+      // Sticky Navbar subtle shadow on scroll
+      const navbar = document.getElementById('main-navbar');
+      window.addEventListener('scroll', function () {
+        if (!navbar) return;
+        if (window.scrollY > 24) {
+          navbar.classList.add('shadow-sm', 'border-outline-gold/50');
+        } else {
+          navbar.classList.remove('shadow-sm', 'border-outline-gold/50');
+        }
+      });
+
+      // Testimonial Carousel
+      const slides = Array.from(document.querySelectorAll('.testimonial-slide'));
+      const dots = Array.from(document.querySelectorAll('.carousel-dot'));
+      const prevBtn = document.getElementById('carousel-prev');
+      const nextBtn = document.getElementById('carousel-next');
+      let currentSlide = 0;
+
+      function showSlide(index) {
+        if (!slides.length) return;
+        currentSlide = (index + slides.length) % slides.length;
+        slides.forEach(function (slide, idx) {
+          if (idx === currentSlide) {
+            slide.removeAttribute('hidden');
+          } else {
+            slide.setAttribute('hidden', '');
+          }
+        });
+        dots.forEach(function (dot, idx) {
+          const isActive = idx === currentSlide;
+          dot.setAttribute('aria-current', String(isActive));
+          if (isActive) {
+            dot.classList.remove('w-2.5', 'bg-outline');
+            dot.classList.add('w-7', 'bg-champagne-gold');
+          } else {
+            dot.classList.remove('w-7', 'bg-champagne-gold');
+            dot.classList.add('w-2.5', 'bg-outline');
+          }
+        });
+      }
+
+      if (prevBtn) prevBtn.addEventListener('click', function () { showSlide(currentSlide - 1); });
+      if (nextBtn) nextBtn.addEventListener('click', function () { showSlide(currentSlide + 1); });
+      dots.forEach(function (dot, idx) {
+        dot.addEventListener('click', function () { showSlide(idx); });
+      });
+
+      // Pre-select service from "Book Now" buttons
+      const serviceSelect = document.getElementById('booking-service');
+      const bookingSection = document.getElementById('booking');
+      document.querySelectorAll('.book-service-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const chosen = btn.getAttribute('data-book-service');
+          if (serviceSelect && chosen) {
+            serviceSelect.value = chosen;
+          }
+          if (bookingSection) {
+            bookingSection.scrollIntoView({ behavior: 'smooth' });
+          }
+        });
+      });
+
+      // Appointment Booking Form + WhatsApp Integration
+      const bookingForm = document.getElementById('booking-form');
+      const feedbackEl = document.getElementById('booking-feedback');
+      const whatsappBtn = document.getElementById('whatsapp-booking-btn');
+
+      function showFeedback(message, isError) {
+        if (!feedbackEl) return;
+        feedbackEl.classList.remove('hidden', 'bg-soft-ivory', 'border-champagne-gold', 'text-deep-charcoal', 'bg-error/10', 'border-error', 'text-error');
+        if (isError) {
+          feedbackEl.classList.add('bg-error/10', 'border-error', 'text-error');
+        } else {
+          feedbackEl.classList.add('bg-soft-ivory', 'border-champagne-gold', 'text-deep-charcoal');
+        }
+        feedbackEl.textContent = message;
+      }
+
+      if (bookingForm) {
+        bookingForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          const name = document.getElementById('booking-name').value.trim();
+          const phone = document.getElementById('booking-phone').value.trim();
+          const service = document.getElementById('booking-service').value.trim();
+          const date = document.getElementById('booking-date').value.trim();
+          const time = document.getElementById('booking-time').value.trim();
+
+          if (!name || !phone || !service || !date || !time) {
+            showFeedback('Please complete your name, phone number, preferred service, date, and time to submit your reservation request.', true);
+            return;
+          }
+
+          showFeedback('Thank you, ' + name + '. Your reservation request for ' + service + ' on ' + date + ' at ' + time + ' has been prepared for our concierge. For immediate confirmation, you may also send this request via WhatsApp.', false);
+        });
+      }
+
+      if (whatsappBtn) {
+        whatsappBtn.addEventListener('click', function () {
+          const name = document.getElementById('booking-name').value.trim() || 'Guest';
+          const service = document.getElementById('booking-service').value.trim() || 'a salon treatment';
+          const date = document.getElementById('booking-date').value.trim() || 'an upcoming date';
+          const time = document.getElementById('booking-time').value.trim() || 'preferred time';
+          const text = 'Hello Maison Dorée, my name is ' + name + '. I would like to book ' + service + ' on ' + date + ' at ' + time + '.';
+          window.open('https://wa.me/15550192834?text=' + encodeURIComponent(text), '_blank', 'noopener,noreferrer');
+        });
+      }
+
+      // Set minimum date on booking date picker to today
+      const dateInput = document.getElementById('booking-date');
+      if (dateInput) {
+        const today = new Date().toISOString().split('T')[0];
+        dateInput.setAttribute('min', today);
+      }
+
+      // Active navigation link highlighting on scroll
+      const navLinks = Array.from(document.querySelectorAll('header nav a[href^="#"]'));
+      const trackedSections = Array.from(document.querySelectorAll('main section[id]'));
+      if ('IntersectionObserver' in window && trackedSections.length) {
+        const navObserver = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              const id = entry.target.getAttribute('id');
+              navLinks.forEach(function (link) {
+                if (link.getAttribute('href') === '#' + id) {
+                  link.classList.add('text-primary-deep', 'font-medium');
+                } else {
+                  link.classList.remove('text-primary-deep', 'font-medium');
+                }
+              });
+            }
+          });
+        }, { rootMargin: '-35% 0px -55% 0px' });
+
+        trackedSections.forEach(function (sec) {
+          navObserver.observe(sec);
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
