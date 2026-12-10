@@ -1,5 +1,5 @@
 import { FormEvent, useEffect, useMemo, useState } from 'react';
-import { SALON_CONTACT, SERVICES, TIME_SLOTS } from '../data/salonData';
+import { SALON_CONTACT, SERVICES, TIME_SLOTS } from "./salonData";
 
 interface BookingSectionProps {
   selectedService: string;
