@@ -1,4 +1,4 @@
-import { SALON_CONTACT } from '../data/salonData';
+import { SALON_CONTACT } from './salonData';
 
 export function Footer() {
   return (
