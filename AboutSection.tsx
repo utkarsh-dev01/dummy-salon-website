@@ -1,4 +1,4 @@
-import { ABOUT_PILLARS, IMAGES } from '../data/salonData';
+import { ABOUT_PILLARS, IMAGES } from "./salonData";
 import { ResilientImage } from './ResilientImage';
 
 export function AboutSection() {
