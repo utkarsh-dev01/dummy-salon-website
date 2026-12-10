@@ -1,4 +1,4 @@
-import { EXPERTS } from '../data/salonData';
+import { EXPERTS } from './salonData';
 import { ResilientImage } from './ResilientImage';
 
 export function ExpertsSection() {
