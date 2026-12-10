@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { TESTIMONIALS } from '../data/salonData';
+import { TESTIMONIALS } from './salonData';
 
 export function TestimonialsSection() {
   const [currentSlide, setCurrentSlide] = useState(0);
